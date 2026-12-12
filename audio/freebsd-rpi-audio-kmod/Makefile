@@ -1,5 +1,5 @@
 PORTNAME=	freebsd-rpi-audio-kmod
-DISTVERSION=	0.0.20261211
+DISTVERSION=	0.0.20261212
 CATEGORIES=	audio
 
 MAINTAINER=	spagu@users.noreply.github.com
@@ -17,7 +17,7 @@ USES=		kmod
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
 GH_PROJECT=	freebsd-rpi-audio
-GH_TAGNAME=	d0dac9c022b92b7c285118972b55f67d59001d1b
+GH_TAGNAME=	90585fe7e9b681b64da2e1d8fa6ef81f73041ea6
 
 # Builds from sys/contrib/vchiq of SRC_BASE with the patches of the project.
 ALL_TARGET=	all
