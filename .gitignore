@@ -1,0 +1,6 @@
+# Build output of the ports framework when a port is built in place
+work/
+*.pkg
+# Editor and system files
+.DS_Store
+*.swp
