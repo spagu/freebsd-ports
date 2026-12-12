@@ -45,7 +45,7 @@ Packages built from these ports are published, signed, at https://freebsd.tradik
 1. Tag the driver in its own repository (`v<version>`). A driver without tags is pinned to a full commit id.
 2. In a checkout of [freebsd-rpi-images](https://github.com/spagu/freebsd-rpi-images), run `scripts/update-port.sh -C <this checkout> -p <category>/<port> v<version>`. It rewrites `DISTVERSION`, `GH_TAGNAME` and `distinfo`.
 3. Commit here, add a line to [CHANGELOG.md](CHANGELOG.md), push.
-4. In freebsd-rpi, point `portsCommit` of `scripts/ports.conf` at the new commit. The package build takes the ports from exactly that commit.
+4. In freebsd-rpi-images, point `portsCommit` of `scripts/ports.conf` at the new commit. The package build takes the ports from exactly that commit.
 
 Before a port goes to the official tree it has to pass `portlint -AC` and `poudriere testport`. What has been built and tested so far is recorded in [CHANGELOG.md](CHANGELOG.md).
 
