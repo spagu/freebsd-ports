@@ -1,9 +1,9 @@
 PORTNAME=	freebsd-rpi-audio-kmod
-DISTVERSION=	0.0.20261212
+DISTVERSION=	0.3.0
 CATEGORIES=	audio
 
 MAINTAINER=	spagu@users.noreply.github.com
-COMMENT=	VCHIQ transport and bcm2835_audio sound driver for Raspberry Pi boards
+COMMENT=	Sound drivers for Raspberry Pi boards: VCHIQ audio, I2S and PWM
 WWW=		https://github.com/spagu/freebsd-rpi-audio
 
 LICENSE=	BSD2CLAUSE
@@ -17,7 +17,7 @@ USES=		kmod
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
 GH_PROJECT=	freebsd-rpi-audio
-GH_TAGNAME=	90585fe7e9b681b64da2e1d8fa6ef81f73041ea6
+GH_TAGNAME=	v0.3.0
 
 # Builds from sys/contrib/vchiq of SRC_BASE with the patches of the project.
 ALL_TARGET=	all
@@ -27,6 +27,9 @@ MAKE_JOBS_UNSAFE=	yes
 
 do-install:
 	${INSTALL_KLD} ${WRKSRC}/driver/vchiq/vchiq.ko \
-		${WRKSRC}/driver/bcm2835_audio/bcm2835_audio.ko ${STAGEDIR}${KMODDIR}/
+		${WRKSRC}/driver/bcm2835_audio/bcm2835_audio.ko \
+		${WRKSRC}/driver/bcm2835_i2s/bcm2835_i2s.ko \
+		${WRKSRC}/driver/bcm2835_pwmaudio/bcm2835_pwmaudio.ko \
+		${STAGEDIR}${KMODDIR}/
 
 .include <bsd.port.mk>

@@ -6,6 +6,7 @@ All notable changes. Format: [Keep a Changelog](https://keepachangelog.com/en/1.
 
 ### Changed
 
+- `audio/freebsd-rpi-audio-kmod` 0.3.0: the driver at tag `v0.3.0`; the package now installs four modules (`bcm2835_i2s` and `bcm2835_pwmaudio` added).
 - `audio/freebsd-rpi-audio-kmod` 0.0.20261212: the driver at commit `90585fe`, which also builds against FreeBSD 15.2.
 
 ### Added
