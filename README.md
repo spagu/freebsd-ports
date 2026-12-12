@@ -38,12 +38,12 @@ poudriere bulk -j <jail> -p default -O overlay <category>/<port>
 
 ## Install the packages instead
 
-Packages built from these ports are published, signed, at https://freebsd.tradik.com/m/ports/. That page has the `pkg` repository settings and the public key. The images of [freebsd-rpi](https://github.com/spagu/freebsd-rpi) come with that repository set up.
+Packages built from these ports are published, signed, at https://freebsd.tradik.com/m/ports/. That page has the `pkg` repository settings and the public key. The images of [freebsd-rpi-images](https://github.com/spagu/freebsd-rpi-images) come with that repository set up.
 
 ## Updating a port
 
 1. Tag the driver in its own repository (`v<version>`). A driver without tags is pinned to a full commit id.
-2. In a checkout of [freebsd-rpi](https://github.com/spagu/freebsd-rpi), run `scripts/update-port.sh -C <this checkout> -p <category>/<port> v<version>`. It rewrites `DISTVERSION`, `GH_TAGNAME` and `distinfo`.
+2. In a checkout of [freebsd-rpi-images](https://github.com/spagu/freebsd-rpi-images), run `scripts/update-port.sh -C <this checkout> -p <category>/<port> v<version>`. It rewrites `DISTVERSION`, `GH_TAGNAME` and `distinfo`.
 3. Commit here, add a line to [CHANGELOG.md](CHANGELOG.md), push.
 4. In freebsd-rpi, point `portsCommit` of `scripts/ports.conf` at the new commit. The package build takes the ports from exactly that commit.
 
