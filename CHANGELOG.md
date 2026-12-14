@@ -12,6 +12,7 @@ All notable changes. Format: [Keep a Changelog](https://keepachangelog.com/en/1.
 
 ### Added
 
+- `net/freebsd-rpi-bt-kmod` 1.0.0_1: the package installs the programs `rpibtprobe`, `rpibtfw`, `rpibtpower`, `rpibtattach` and `rpibtatt` (`sbin`), the start script `etc/rc.d/rpibt` and the manual pages of the modules and programs. `hccontrol` and the other base tools are not in the package: on a pkgbase system they come from `FreeBSD-bluetooth` and `FreeBSD-bluetooth-lib`.
 - `sysutils/freebsd-rpi-fan-kmod` 1.0.0: the `rp1fan` module for the Raspberry Pi 5.
 - The eight ports, moved here from the `ports/` directories of the driver repositories as they were at the commits freebsd-rpi pinned on 2026-12-12: `net/freebsd-rpi-wifi-kmod` 0.22.20, `net/freebsd-rpi-bt-kmod` 0.0.20261211, `audio/freebsd-rpi-audio-kmod` 0.0.20261211, `sysutils/freebsd-rpi-soc-kmod` 0.1.0, `sysutils/freebsd-rpi-rp1-kmod` 0.2.0, `audio/acpi_intel_sst-kmod` 0.69.3, `audio/sst-panel` 0.69.3, `sysutils/intel_rapl-kmod` 0.2.0.
 
