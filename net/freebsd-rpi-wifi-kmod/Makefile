@@ -1,10 +1,10 @@
 PORTNAME=	freebsd-rpi-wifi-kmod
-DISTVERSION=	0.22.20
+DISTVERSION=	1.0.0
 CATEGORIES=	net
 
 MAINTAINER=	spagu@users.noreply.github.com
 COMMENT=	Wi-Fi driver (cywfm) for the Cypress/Broadcom chips of Raspberry Pi boards
-WWW=		https://github.com/spagu/freebsd-rpi-wifi
+WWW=		https://github.com/spagu/freebsd-rpi-drivers/tree/main/drivers/wifi
 
 LICENSE=	BSD2CLAUSE CYPRESS SYNAPTICS
 LICENSE_COMB=	multi
@@ -23,8 +23,9 @@ USES=		kmod
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
-GH_PROJECT=	freebsd-rpi-wifi
-GH_TAGNAME=	v0.22.20
+GH_PROJECT=	freebsd-rpi-drivers
+GH_TAGNAME=	v1.0.0
+WRKSRC_SUBDIR=	drivers/wifi
 
 ALL_TARGET=	module
 

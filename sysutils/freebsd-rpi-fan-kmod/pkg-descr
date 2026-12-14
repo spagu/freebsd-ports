@@ -1,0 +1,4 @@
+rp1fan is a FreeBSD kernel module that runs the cooling fan of a Raspberry
+Pi 5 according to the CPU temperature. It reads the SoC temperature once a
+second and sets the fan speed through the RP1 chip. It works with the GENERIC
+kernel started through UEFI firmware and needs no device tree.

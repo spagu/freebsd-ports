@@ -1,10 +1,10 @@
 PORTNAME=	freebsd-rpi-soc-kmod
-DISTVERSION=	0.1.0
+DISTVERSION=	1.0.0
 CATEGORIES=	sysutils
 
 MAINTAINER=	spagu@users.noreply.github.com
 COMMENT=	SoC drivers (temperature, clocks, watchdog, RNG, power, GPIO, ...) for Raspberry Pi 3 and 4
-WWW=		https://github.com/spagu/freebsd-rpi-soc
+WWW=		https://github.com/spagu/freebsd-rpi-drivers/tree/main/drivers/soc
 
 LICENSE=	BSD2CLAUSE
 LICENSE_FILE=	${WRKSRC}/LICENSE
@@ -16,8 +16,9 @@ USES=		kmod
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
-GH_PROJECT=	freebsd-rpi-soc
-GH_TAGNAME=	v0.1.0
+GH_PROJECT=	freebsd-rpi-drivers
+GH_TAGNAME=	v1.0.0
+WRKSRC_SUBDIR=	drivers/soc
 
 ALL_TARGET=	modules
 KMODS=		rpitemp rpifreq rpiwdog rpirng rpipower rpigio rpiclk rpibscs rpiauxspi rpipmic

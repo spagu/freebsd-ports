@@ -1,10 +1,10 @@
 PORTNAME=	freebsd-rpi-rp1-kmod
-DISTVERSION=	0.2.0
+DISTVERSION=	1.0.0
 CATEGORIES=	sysutils
 
 MAINTAINER=	spagu@users.noreply.github.com
 COMMENT=	Drivers for the RP1 I/O chip of the Raspberry Pi 5 (GPIO, PWM, Ethernet, UART, I2C, SPI)
-WWW=		https://github.com/spagu/freebsd-rpi-rp1
+WWW=		https://github.com/spagu/freebsd-rpi-drivers/tree/main/drivers/rp1
 
 LICENSE=	BSD2CLAUSE
 LICENSE_FILE=	${WRKSRC}/LICENSE
@@ -16,8 +16,9 @@ USES=		kmod
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
-GH_PROJECT=	freebsd-rpi-rp1
-GH_TAGNAME=	v0.2.0
+GH_PROJECT=	freebsd-rpi-drivers
+GH_TAGNAME=	v1.0.0
+WRKSRC_SUBDIR=	drivers/rp1
 
 ALL_TARGET=	modules
 KMODS=		rp1 rp1gpio rp1pwm rp1eth rp1uart rp1iic rp1spi

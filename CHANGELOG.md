@@ -6,11 +6,13 @@ All notable changes. Format: [Keep a Changelog](https://keepachangelog.com/en/1.
 
 ### Changed
 
+- The five Raspberry Pi ports (`net/freebsd-rpi-wifi-kmod`, `net/freebsd-rpi-bt-kmod`, `audio/freebsd-rpi-audio-kmod`, `sysutils/freebsd-rpi-soc-kmod`, `sysutils/freebsd-rpi-rp1-kmod`) take their source from `spagu/freebsd-rpi-drivers` at tag `v1.0.0` and are version 1.0.0. Each builds its driver folder (`WRKSRC_SUBDIR=drivers/<driver>`); the package names and the files they install are unchanged.
 - `audio/freebsd-rpi-audio-kmod` 0.3.0: the driver at tag `v0.3.0`; the package now installs four modules (`bcm2835_i2s` and `bcm2835_pwmaudio` added).
 - `audio/freebsd-rpi-audio-kmod` 0.0.20261212: the driver at commit `90585fe`, which also builds against FreeBSD 15.2.
 
 ### Added
 
+- `sysutils/freebsd-rpi-fan-kmod` 1.0.0: the `rp1fan` module for the Raspberry Pi 5.
 - The eight ports, moved here from the `ports/` directories of the driver repositories as they were at the commits freebsd-rpi pinned on 2026-12-12: `net/freebsd-rpi-wifi-kmod` 0.22.20, `net/freebsd-rpi-bt-kmod` 0.0.20261211, `audio/freebsd-rpi-audio-kmod` 0.0.20261211, `sysutils/freebsd-rpi-soc-kmod` 0.1.0, `sysutils/freebsd-rpi-rp1-kmod` 0.2.0, `audio/acpi_intel_sst-kmod` 0.69.3, `audio/sst-panel` 0.69.3, `sysutils/intel_rapl-kmod` 0.2.0.
 
 ### Changed

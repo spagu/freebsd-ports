@@ -1,10 +1,10 @@
 PORTNAME=	freebsd-rpi-bt-kmod
-DISTVERSION=	0.0.20261211
+DISTVERSION=	1.0.0
 CATEGORIES=	net
 
 MAINTAINER=	spagu@users.noreply.github.com
 COMMENT=	Bluetooth drivers (ng_h4, rpibtaux, rpi5bt) for Raspberry Pi boards
-WWW=		https://github.com/spagu/freebsd-rpi-bt
+WWW=		https://github.com/spagu/freebsd-rpi-drivers/tree/main/drivers/bluetooth
 
 LICENSE=	BSD2CLAUSE CYPRESS
 LICENSE_COMB=	multi
@@ -20,8 +20,9 @@ USES=		kmod
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
-GH_PROJECT=	freebsd-rpi-bt
-GH_TAGNAME=	b3fa967939fcdd5455975e4c3c66725cb397a503
+GH_PROJECT=	freebsd-rpi-drivers
+GH_TAGNAME=	v1.0.0
+WRKSRC_SUBDIR=	drivers/bluetooth
 
 # The diagnostic modules rpibtmu and rpibtuart are not built: they are
 # test tools, not part of the driver.

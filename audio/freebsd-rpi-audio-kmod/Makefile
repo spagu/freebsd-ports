@@ -1,10 +1,10 @@
 PORTNAME=	freebsd-rpi-audio-kmod
-DISTVERSION=	0.3.0
+DISTVERSION=	1.0.0
 CATEGORIES=	audio
 
 MAINTAINER=	spagu@users.noreply.github.com
 COMMENT=	Sound drivers for Raspberry Pi boards: VCHIQ audio, I2S and PWM
-WWW=		https://github.com/spagu/freebsd-rpi-audio
+WWW=		https://github.com/spagu/freebsd-rpi-drivers/tree/main/drivers/audio
 
 LICENSE=	BSD2CLAUSE
 LICENSE_FILE=	${WRKSRC}/LICENSE
@@ -16,8 +16,9 @@ USES=		kmod
 
 USE_GITHUB=	yes
 GH_ACCOUNT=	spagu
-GH_PROJECT=	freebsd-rpi-audio
-GH_TAGNAME=	v0.3.0
+GH_PROJECT=	freebsd-rpi-drivers
+GH_TAGNAME=	v1.0.0
+WRKSRC_SUBDIR=	drivers/audio
 
 # Builds from sys/contrib/vchiq of SRC_BASE with the patches of the project.
 ALL_TARGET=	all
